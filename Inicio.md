@@ -1,6 +1,6 @@
-### **Welcome to the ml_streaming wiki!**
+### **Bienvenidos ala Wiki de ml_streaming!**
 
-**ml_streaming** es un cliente gráfico sencillo para DarkIce, diseñado como parte del Proyecto MediosLibres Linux.  Esta basado en DarkIce y DarkSnow como bases de desarrollo.
+**ml_streaming** es un cliente gráfico sencillo para _**DarkIce**_, diseñado como parte del Proyecto MediosLibres Linux.  Esta basado en DarkIce y DarkSnow como bases de desarrollo.
 
 ml_streaming la interface está escrita en GTK+2 para el cliente de streaming DarkIce.  Desarrollado por Jaime Ernesto Mora ([jemora@madioslibres.org.ve](mailto:jemora@madioslibres.org.ve)), basado en un programa de Rafael Diniz.
 
@@ -62,4 +62,4 @@ USA.
 **## DISPONIBILIDAD**
 
 La versión mas reciente de ml_streaming puede ser descargada desde
-la página GitHub en https://github.com/medioslibres/ml_streaming/.
+la página GitHub en [https://github.com/medioslibres/ml_streaming/](https://github.com/medioslibres/ml_streaming/).
